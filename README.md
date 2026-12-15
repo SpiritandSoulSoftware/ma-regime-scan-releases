@@ -1,8 +1,8 @@
 # MA Regime Scan: downloads
 
 MA Regime Scan is a free Windows app that shows where a stock or fund stands against its long-term moving average.
-Download: get MARegimeScan-1.3.3.msi from the latest release. The "Source code" links are added by GitHub and do not contain the app.
-https://github.com/SpiritandSoulSoftware/ma-regime-scan-releases
+
+**Download:** get `MARegimeScan-1.3.3.msi` from the [latest release](https://github.com/SpiritandSoulSoftware/ma-regime-scan-releases/releases/latest). The "Source code" links are added by GitHub and do not contain the app.
 
 - Website: https://www.spiritandsoulsoftware.com
 - Registration: https://register.spiritandsoulsoftware.com
